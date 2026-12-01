@@ -44,7 +44,7 @@ Co-PI: Surfing Performance Analysis using AI, funded by [SportTrack.ai](https://
 
 Leader of [Women in Mathematics and Computer Science (WiMACS)](https://qsimeng.github.io/wimacs/).
 
-Leader of [Levelling Up: Computer Science 2026 - 2028](https://www.bcs.org/deliver-and-teach-qualifications/teachers-schools-and-colleges/levelling-up-computer-science/).
+Leader of [Levelling Up: Computer Science 2026 - 2028](https://qsimeng.github.io/wimacs/2026-09-12-LU/).
 
 Leader of Learning Demonstrators Allocation for the School of Mathematics and Computer Science.
 
