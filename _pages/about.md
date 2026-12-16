@@ -17,11 +17,12 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
   
-I am a [Lecturer in Computational Imaging](https://www.swansea.ac.uk/staff/simeng.qiu/) at Swansea University in the UK and a Fellow of the [Higher Education Academy](https://en.wikipedia.org/wiki/Advance_HE) (FHEA).
+I am a [Lecturer in Computational Imaging](https://www.swansea.ac.uk/staff/simeng.qiu/) at Swansea University and a Fellow of the [Higher Education Academy](https://en.wikipedia.org/wiki/Advance_HE) (FHEA).
 
-After earning two Bachelor's Degrees from Harbin Institute of Technology and the University of Birmingham in 2016, a Master's Degree from KAUST in 2018, I joined [Professor Wolfgang Heidrich's](https://scholar.google.com/citations?user=IQSbom0AAAAJ&hl=en) Computational Imaging Group and received my PhD degree in December 2023. I then moved to Swansea University in 2024 as a Lecturer and, alongside my academic role, obtianed a PGCert in Teaching in Higher Education in 2026.
+After earning two Bachelor's Degrees from Harbin Institute of Technology and the University of Birmingham (honour) in 2016, a Master's Degree from KAUST in 2018, I joined [Professor Wolfgang Heidrich's](https://scholar.google.com/citations?user=IQSbom0AAAAJ&hl=en) Computational Imaging Group and received my PhD degree in December 2023. I then moved to Swansea University as a Lecturer in 2014, alongside my academic role, obtianed a PGCert in Teaching in Higher Education in 2026.
 
-My research focuses on computational imaging, an interdisciplinary field that integrates methods from computer vision, computer graphics, image processing, inverse problems, optics, and deep learning. It involves co-designing hardware and software for solving complex imaging problems. I am always seeking enthusiastic PhD students, Master's students, and visiting scholars who are motivated to work on Computational Imaging, Computer Vision, Computer Graphics or related fields. Please send me your CV to join my group or contact me if you need assistance within my research area.
+My main research area is computational imaging, which lies at the intersection of computer vision, computer graphics, image processing, inverse problems, optics, and deep learning. I am paticularlly interested in co-designing hardware and software to solve complex imaging problems. Escpecially regarding the encoding of angular inforamtion into computational imaging. Please send me your CV if your are keen to join my group or contact me if you need research assistance.
+
 
 ---
 
