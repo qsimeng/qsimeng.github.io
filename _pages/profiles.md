@@ -1,7 +1,7 @@
 ---
 layout: profiles
-permalink: /people/
-title: People
+permalink: /Team/
+title: Team
 description: Computational Imaging Group
 nav: true
 nav_order: 6
