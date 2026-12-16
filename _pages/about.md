@@ -47,6 +47,3 @@ Leader of [Women in Mathematics and Computer Science (WiMACS)](https://qsimeng.g
 Leader of [Levelling Up: Computer Science 2026 - 2028](https://qsimeng.github.io/wimacs/2026-12-12-LU).
 
 Leader of Learning Demonstrators Allocation for the School of Mathematics and Computer Science.
-
-Core Member of [Computer Science Research Energies (CORE)
-](https://www.swansea.ac.uk/compsci/research-and-impact/computer-science-research-energies-core/).
