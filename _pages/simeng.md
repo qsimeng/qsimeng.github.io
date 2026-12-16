@@ -1,4 +1,4 @@
-[Simeng Qiu](https://qsimeng.github.io/)
+Group Leader: [Simeng Qiu](https://qsimeng.github.io/)
 
 Lecturer in Computational Imaging, Swansea University, UK, since 2024.
 
